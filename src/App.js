@@ -1,6 +1,7 @@
 import React from "react";
 import "./App.css";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 import NavbarHook from "./NavbarHook/NavbarHook";
 import Home from "./pages/Home";
 import Game from "./pages/Game";
@@ -22,6 +23,7 @@ const App = () => {
             <Route path="/Contact" element={<Contact />} />
           </Routes>
       </main>
+      <Analytics />
     </Router>
   );
 };
